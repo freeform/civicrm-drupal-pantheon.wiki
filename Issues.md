@@ -1,0 +1,2 @@
+## Errors in applying patches
+There are times when running drush make that some of the patches won’t be applied successfully--you’ll see an error message. This can happen when something more drastic is changed in the CiviCRM code. Usually these patches get fixed in the upstream repository. If you get an error please create an issue in the repository `https://github.com/freeform/civicrm-drupal-pantheon/issues`.
