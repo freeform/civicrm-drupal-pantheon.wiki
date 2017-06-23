@@ -1,4 +1,4 @@
-Welcome to the civicrm-drupal-pantheon wiki!
+Welcome to the civicrm-drupal-pantheon wiki! The goal of this work is to eliminate CiviCRM-related errors in a Pantheon environment, most often triggered by binding switches. This work is paid for by First Turn New Media and has been in partnership with Freeform Solutions. 
 
 1. [[Installing patched CiviCRM]]
 2. [[Updating a site currently using CiviCRM]] to use this version
