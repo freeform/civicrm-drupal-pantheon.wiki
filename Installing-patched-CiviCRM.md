@@ -1,5 +1,5 @@
 1. Download the repository.
-2. Check the drush make file `civicrm_drupal_pantheon.make` to ensure all the patches you want are enabled.
+2. Either use the bundled version of CiviCRM with default patches, or rebuild by editing the drush make file `civicrm_drupal_pantheon.make` to ensure all the patches you want are enabled.
 3. Run `drush make --no-core civicrm_drupal_pantheon.make` which will be installed in civicrm-drupal-pantheon/sites/all/modules/civicrm.
 4. Move it to `WEBROOT/sites/all/modules/`.
 5. Commit the code and push to the dev or multidev site.
