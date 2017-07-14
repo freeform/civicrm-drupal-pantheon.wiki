@@ -1,5 +1,5 @@
 1. Make a multidev on Pantheon to test or use the dev site with master branch if you don’t have access.
-2. Download the 4.7 branch of `https://github.com/freeform/civicrm-drupal-pantheon/` and place in `sites/all/civicrm-drupal-pantheon` of the client site.
+2. Download the [latest release](https://github.com/freeform/civicrm-drupal-pantheon/releases/latest) of `https://github.com/freeform/civicrm-drupal-pantheon/` and place in `sites/all/civicrm-drupal-pantheon` of the client site.
 3. Download an unpatched version of CiviCRM and replace the old `sites/all/modules/civicrm`.
 4. Do a git diff of `sites/all/modules/civicrm` to get a sense if there are any hacks which you might need to make into a patch for this file. (This can be tricky if some of those hacks are similar to what’s in the drush make file).
 5. Check the drush make file.
